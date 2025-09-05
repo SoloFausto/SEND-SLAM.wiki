@@ -1,1 +1,1 @@
-Welcome to the EZ-SLAM development site
+Welcome to the SEND-SLAM development wiki
