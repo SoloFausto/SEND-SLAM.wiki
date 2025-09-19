@@ -13,5 +13,7 @@
 
 [ZeroMQ](https://zeromq.org) Messaging Library
 
+[Burrito](https://hexdocs.pm/burrito/readme.html) Self-Contained Elixir binaries
+
 [Scenic](https://github.com/ScenicFramework/scenic) Elixir UI Library
 
