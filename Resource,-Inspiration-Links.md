@@ -13,3 +13,5 @@
 
 [ZeroMQ](https://zeromq.org) Messaging Library
 
+[Scenic](https://github.com/ScenicFramework/scenic) Elixir UI Library
+
