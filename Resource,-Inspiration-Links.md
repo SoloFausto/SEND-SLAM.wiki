@@ -12,6 +12,7 @@
 [Slambook](https://github.com/gaoxiang12/slambook-en) A lot of information on the details of how SLAM algorithms work.
 
 [ZeroMQ](https://zeromq.org) Messaging Library
+[EVision](https://github.com/cocoa-xu/evision) Elixir OpenCV Bindings
 
 [Burrito](https://hexdocs.pm/burrito/readme.html) Self-Contained Elixir binaries
 
